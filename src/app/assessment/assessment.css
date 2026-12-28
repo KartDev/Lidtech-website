@@ -364,6 +364,10 @@
   gap: 1rem;
 }
 
+.assessment-cta:only-child {
+  grid-column: 1 / -1;
+}
+
 .assessment-cta {
   display: grid;
   gap: 1rem;
