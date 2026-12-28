@@ -297,7 +297,7 @@ export default function HomePage() {
 
       <section className="cta-panel reveal">
         <div>
-          <p className="eyebrow">Final CTA</p>
+          <p className="eyebrow">Next Steps</p>
           <h2>Need support with cloud architecture, platform engineering, DevOps, or Infrastructure as Code?</h2>
           <p className="section-description">
             Let’s discuss what would be most useful for your team.
@@ -306,6 +306,11 @@ export default function HomePage() {
 
         <div className="cta-actions">
           <ActionButton href={siteConfig.bookingUrl} label="Book an Intro Call" />
+          <ActionButton
+            href={siteConfig.hero.secondaryCta.href}
+            label={siteConfig.hero.secondaryCta.label}
+            variant="secondary"
+          />
           <ActionButton
             href={`mailto:${siteConfig.email}`}
             label="Get in Touch"

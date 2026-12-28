@@ -1,3 +1,5 @@
+import { assessmentConfig } from "./assessment-config";
+
 import type {
   FaqItem,
   ProcessStep,
@@ -214,8 +216,8 @@ export const siteConfig: SiteConfig = {
       href: "https://calendly.com/oskar-lidtech/introduction",
     },
     secondaryCta: {
-      label: "Explore Services",
-      href: "#services",
+      label: "Take the Readiness Assessment",
+      href: `${assessmentConfig.slug}/`,
     },
     highlights: [
       "Clear cloud and platform architecture",
