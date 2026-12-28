@@ -25,20 +25,28 @@ function ActionButton({
   label: string;
   variant?: "primary" | "secondary" | "ghost";
 }) {
-  const external = isExternalLink(href);
-
-  return (
-    <a
-      className={`button button-${variant}`}
-      href={href}
-      rel={external ? "noreferrer" : undefined}
-      target={external ? "_blank" : undefined}
-    >
+  const className = `button button-${variant}`;
+  const content = (
+    <>
       <span>{label}</span>
       <span aria-hidden="true" className="button-arrow">
         -&gt;
       </span>
-    </a>
+    </>
+  );
+
+  if (isExternalLink(href)) {
+    return (
+      <a className={className} href={href} rel="noreferrer" target="_blank">
+        {content}
+      </a>
+    );
+  }
+
+  return (
+    <Link className={className} href={href}>
+      {content}
+    </Link>
   );
 }
 
