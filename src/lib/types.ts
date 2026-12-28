@@ -25,12 +25,12 @@ export type ValuePropItem = {
   description: string;
 };
 
-export type ProofItem = {
-  title: string;
-  context: string;
-  situation: string;
-  work: string;
-  result: string;
+export type Proof = {
+  certificationsLabel: string;
+  certifications: string[];
+  reviewLabel: string;
+  reviewTitle: string;
+  deliverables: { title: string; detail: string }[];
 };
 
 export type EngagementItem = {
@@ -43,8 +43,6 @@ export type Bio = {
   name: string;
   role: string;
   paragraphs: string[];
-  credentialsLabel: string;
-  credentials: string[];
 };
 
 export type ProcessStep = {
@@ -86,7 +84,7 @@ export type SiteConfig = {
   stats: StatItem[];
   services: ServiceItem[];
   valueProps: ValuePropItem[];
-  proof: ProofItem[];
+  proof: Proof;
   engagements: EngagementItem[];
   bio: Bio;
   process: ProcessStep[];

@@ -3,7 +3,7 @@ import type {
   EngagementItem,
   FaqItem,
   ProcessStep,
-  ProofItem,
+  Proof,
   ServiceItem,
   SiteConfig,
   SocialLink,
@@ -105,34 +105,54 @@ const valueProps: ValuePropItem[] = [
   },
 ];
 
-// Every [PLACEHOLDER: ...] below must be replaced with a fact Oskar supplied before this ships.
-const proof: ProofItem[] = [
-  {
-    context: "[PLACEHOLDER: type of organisation, anonymised]",
-    title: "[PLACEHOLDER: project one in a few words]",
-    situation: "[PLACEHOLDER: what was wrong or missing]",
-    work: "[PLACEHOLDER: what Oskar did]",
-    result: "[PLACEHOLDER: what changed, with a real figure if there is one]",
-  },
-  {
-    context: "[PLACEHOLDER: type of organisation, anonymised]",
-    title: "[PLACEHOLDER: project two in a few words]",
-    situation: "[PLACEHOLDER: what was wrong or missing]",
-    work: "[PLACEHOLDER: what Oskar did]",
-    result: "[PLACEHOLDER: what changed, with a real figure if there is one]",
-  },
-];
+const proof: Proof = {
+  certificationsLabel: "Certifications",
+  certifications: [
+    "AWS Solutions Architect Professional",
+    "AWS DevOps Engineer Professional",
+    "AWS Solutions Architect Associate",
+    "Azure Solutions Architect (AZ-305)",
+    "Azure DevOps Engineer (AZ-400)",
+    "Azure Administrator (AZ-104)",
+  ],
+  reviewLabel: "Cloud Platform Review",
+  reviewTitle: "What you receive",
+  deliverables: [
+    {
+      title: "Findings report",
+      detail: "Your platform scored across six core areas, with the evidence behind each score.",
+    },
+    {
+      title: "Cost attribution snapshot",
+      detail: "Tagging coverage, unallocated spend, and the top waste candidates.",
+    },
+    {
+      title: "Prioritized roadmap",
+      detail:
+        "The top 10 actions with owner, effort, and impact, sequenced into 30, 60, and 90 days.",
+    },
+    {
+      title: "Executive summary",
+      detail: "One page for leadership and finance.",
+    },
+    {
+      title: "Live readout",
+      detail: "A walkthrough with your team, including how to start on the top three actions.",
+    },
+    {
+      title: "30-day follow-up call",
+      detail: "A check on progress and anything that is blocked.",
+    },
+  ],
+};
 
 const bio: Bio = {
   name: "Oskar Lidstrom",
   role: "Cloud Architect and Consultant, Lidtech",
   paragraphs: [
-    "[PLACEHOLDER: years of hands-on experience and main platforms]",
-    "[PLACEHOLDER: background, the roles that led here]",
-    "[PLACEHOLDER: how Oskar works with a client team]",
+    "I work hands-on with Azure, AWS, and Terraform across platform engineering, cloud governance, cost, and security.",
+    "I started in IT support and have since worked as a cloud engineer, DevOps engineer, and solutions architect.",
   ],
-  credentialsLabel: "Certifications",
-  credentials: ["[PLACEHOLDER: current certifications, one per line]"],
 };
 
 const engagements: EngagementItem[] = [
@@ -259,7 +279,7 @@ export const siteConfig: SiteConfig = {
   navItems: [
     { label: "Services", href: "#services" },
     { label: "Why Lidtech", href: "#why" },
-    { label: "Experience", href: "#proof" },
+    { label: "Credentials", href: "#proof" },
     { label: "About", href: "#about" },
     { label: "How We Help", href: "#process" },
     { label: "FAQ", href: "#faq" },

@@ -207,35 +207,33 @@ export default function HomePage() {
 
       <Section
         id="proof"
-        eyebrow="Selected Experience"
-        title="Work Oskar has delivered."
-        description="[PLACEHOLDER: one line saying where this work was done, with names left out]"
+        eyebrow="Credentials and Method"
+        title="Know what you are buying."
+        description="A standard Cloud Platform Review takes four weeks from read-only access to readout, and about six hours of your team's time. Nothing is changed in your environment."
       >
-        <div className="card-grid card-grid-proof">
-          {siteConfig.proof.map((item, index) => (
-            <article
-              className="proof-card reveal"
-              key={item.title}
-              style={{ animationDelay: `${index * 0.12}s` }}
-            >
-              <p className="proof-context">{item.context}</p>
-              <h3>{item.title}</h3>
-              <dl className="proof-facts">
-                <div>
-                  <dt>Situation</dt>
-                  <dd>{item.situation}</dd>
+        <div className="proof-layout">
+          <article className="proof-card reveal">
+            <p className="proof-context">{siteConfig.proof.certificationsLabel}</p>
+            <h3>{siteConfig.bio.name}</h3>
+            <ul className="service-list">
+              {siteConfig.proof.certifications.map((certification) => (
+                <li key={certification}>{certification}</li>
+              ))}
+            </ul>
+          </article>
+
+          <article className="proof-card reveal reveal-delay-1">
+            <p className="proof-context">{siteConfig.proof.reviewLabel}</p>
+            <h3>{siteConfig.proof.reviewTitle}</h3>
+            <dl className="proof-facts">
+              {siteConfig.proof.deliverables.map((item) => (
+                <div key={item.title}>
+                  <dt>{item.title}</dt>
+                  <dd>{item.detail}</dd>
                 </div>
-                <div>
-                  <dt>Work</dt>
-                  <dd>{item.work}</dd>
-                </div>
-                <div>
-                  <dt>Result</dt>
-                  <dd>{item.result}</dd>
-                </div>
-              </dl>
-            </article>
-          ))}
+              ))}
+            </dl>
+          </article>
         </div>
       </Section>
 
@@ -276,14 +274,6 @@ export default function HomePage() {
             {siteConfig.bio.paragraphs.map((paragraph) => (
               <p key={paragraph}>{paragraph}</p>
             ))}
-            <div>
-              <p className="proof-context">{siteConfig.bio.credentialsLabel}</p>
-              <ul className="bio-credentials">
-                {siteConfig.bio.credentials.map((credential) => (
-                  <li key={credential}>{credential}</li>
-                ))}
-              </ul>
-            </div>
           </div>
 
           <aside className="credentials-card reveal reveal-delay-1">
