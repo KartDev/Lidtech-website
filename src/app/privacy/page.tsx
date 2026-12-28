@@ -5,8 +5,8 @@ import { siteConfig } from "@/content/site";
 
 import "./privacy.css";
 
-// Last reviewed by Oskar Lidstrom: TODO(Oskar) review this text before merging. It describes the
-// data flows in this repo as of the date below. Update it when a service or form changes.
+// This text describes the data flows in this repo as of the date below. Update it when a service or
+// form changes. Scores are anonymized after an unsubscribe outside this repo, in MailerLite.
 const lastUpdated = "28 December 2026";
 
 export const metadata: Metadata = {
@@ -144,8 +144,9 @@ export default function PrivacyPage() {
           <h2>How long we keep it</h2>
           <p>
             We keep your name, email address and scores for as long as you stay subscribed. If you unsubscribe, we stop
-            sending emails. If you ask us to delete your data, we delete it from our email list, apart from what we
-            need to keep to make sure you are not emailed again.
+            sending emails and keep your scores only in anonymized form, no longer linked to your name or email
+            address. We keep your email address only to make sure you are not emailed again. If you ask us to delete
+            your data, we delete it from our email list, apart from what we need for that same purpose.
           </p>
           <p>
             Assessment answers saved in your browser stay there until you choose &quot;Start over&quot; or clear your

@@ -33,7 +33,7 @@ export const scoreValues: readonly Score[] = [1, 2, 3, 4];
 
 /**
  * Bands ordered from lowest to highest.
- * TODO(Oskar): confirm thresholds. Read from the old scorer's labels (1.0 / 2.0 / 3.0 / 3.5+ avg):
+ * Thresholds confirmed by Oskar on 2026-12-28, matching the old scorer's labels (1.0 / 2.0 / 3.0 / 3.5+ avg):
  * < 2.0 Foundation gaps, 2.0-2.99 Inconsistent coverage, 3.0-3.49 Maturing platform, >= 3.5 Production-grade.
  */
 export const bands: readonly Band[] = [
