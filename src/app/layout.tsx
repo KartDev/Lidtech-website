@@ -50,20 +50,13 @@ export const metadata: Metadata = {
     siteName: siteConfig.companyName,
     type: "website",
     locale: "en_US",
-    images: [
-      {
-        url: "/og-image.svg",
-        width: 1200,
-        height: 630,
-        alt: siteConfig.meta.title,
-      },
-    ],
+    images: [siteConfig.ogImage],
   },
   twitter: {
     card: "summary_large_image",
     title: siteConfig.meta.title,
     description: siteConfig.meta.description,
-    images: ["/og-image.svg"],
+    images: [siteConfig.ogImage],
   },
   icons: {
     icon: new URL("favicon.svg", `${siteConfig.url}/`).toString(),

@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     siteName: siteConfig.companyName,
     type: "website",
     locale: "en_US",
-    images: [{ url: "/og-image.svg", width: 1200, height: 630, alt: title }],
+    images: [siteConfig.ogImage],
   },
 };
 

@@ -204,6 +204,13 @@ export const siteConfig: SiteConfig = {
     description:
       "Lidtech helps organizations build better cloud and platform foundations through senior specialist consulting in cloud architecture, platform engineering, DevOps, Infrastructure as Code, and technical advisory.",
   },
+  // Must be a PNG or JPEG: LinkedIn and most other platforms generally do not show SVG previews.
+  ogImage: {
+    url: "https://lidtech.se/og-image.png",
+    width: 1200,
+    height: 630,
+    alt: "Lidtech: Build better cloud and platform foundations.",
+  },
   hero: {
     eyebrow: "Lidtech",
     title: "Build better cloud and platform foundations.",
