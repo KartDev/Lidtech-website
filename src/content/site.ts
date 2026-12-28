@@ -108,12 +108,12 @@ const valueProps: ValuePropItem[] = [
 const proof: Proof = {
   certificationsLabel: "Certifications",
   certifications: [
-    "AWS Solutions Architect Professional",
     "AWS DevOps Engineer Professional",
     "AWS Solutions Architect Associate",
     "Azure Solutions Architect (AZ-305)",
     "Azure DevOps Engineer (AZ-400)",
     "Azure Administrator (AZ-104)",
+    "AWS Solutions Architect Professional (previously held, renewal planned)",
   ],
   reviewLabel: "Cloud Platform Review",
   reviewTitle: "What you receive",
