@@ -7,7 +7,7 @@ import "./privacy.css";
 
 // Last reviewed by Oskar Lidstrom: TODO(Oskar) review this text before merging. It describes the
 // data flows in this repo as of the date below. Update it when a service or form changes.
-const lastUpdated = "15 November 2026";
+const lastUpdated = "28 December 2026";
 
 export const metadata: Metadata = {
   title: "Privacy policy",
@@ -108,6 +108,15 @@ export default function PrivacyPage() {
               processes the details you enter under its own terms. See{" "}
               <a href="https://calendly.com/privacy" rel="noreferrer" target="_blank">
                 Calendly&apos;s privacy notice
+              </a>
+              .
+            </li>
+            <li>
+              <strong>Lemon Squeezy</strong> handles purchases of Checklist Pro. When you buy through our checkout
+              link, Lemon Squeezy processes your contact and payment details under its own terms, and we receive your
+              order details so we can deliver and support your purchase. See{" "}
+              <a href="https://www.lemonsqueezy.com/privacy" rel="noreferrer" target="_blank">
+                Lemon Squeezy&apos;s privacy policy
               </a>
               .
             </li>

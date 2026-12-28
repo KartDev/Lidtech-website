@@ -8,10 +8,11 @@ export const assessmentConfig = {
   privacyPolicyUrl: "/privacy/" as string | null,
 
   /**
-   * TODO(Oskar): Lemon Squeezy checkout URL for Cloud Platform Readiness Checklist Pro.
-   * The whole Checklist Pro offer stays hidden on the results page while this is null.
+   * Checkout URL for Cloud Platform Readiness Checklist Pro. Set to null to hide the whole offer.
+   * TODO(Oskar): replace with the Stripe checkout URL before Lemon Squeezy stops processing on
+   * 2027-03-31, and update the payment provider on the privacy page at the same time.
    */
-  proUrl: null as string | null,
+  proUrl: "https://lidtech.lemonsqueezy.com/checkout/buy/68500903-46c4-47df-9ae6-677f3a48379d" as string | null,
 
   discoveryCallUrl: "https://calendly.com/oskar-lidtech/introduction",
 
