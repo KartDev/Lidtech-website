@@ -604,6 +604,22 @@ h3 {
   margin: 0 0 0.9rem;
 }
 
+.proof-facts {
+  display: grid;
+  gap: 0.9rem;
+  margin: 0;
+}
+
+.proof-facts dt {
+  font-weight: 700;
+}
+
+.proof-facts dd {
+  margin: 0.2rem 0 0;
+  color: var(--foreground-soft);
+  line-height: 1.68;
+}
+
 .about-layout {
   grid-template-columns: minmax(0, 1.2fr) minmax(18rem, 0.8fr);
   align-items: start;
@@ -617,6 +633,35 @@ h3 {
 .about-copy p {
   margin: 0;
   font-size: 1.05rem;
+}
+
+.about-copy h3 {
+  font-size: 1.7rem;
+}
+
+.about-copy .bio-role {
+  margin-top: 0.5rem;
+  color: var(--accent-deep);
+  font-weight: 700;
+}
+
+.about-copy .proof-context {
+  margin-bottom: 0.7rem;
+  color: var(--accent-deep);
+  font-size: 0.84rem;
+}
+
+.bio-credentials {
+  display: grid;
+  gap: 0.5rem;
+  margin: 0;
+  padding-left: 1.1rem;
+  color: var(--foreground-soft);
+  line-height: 1.5;
+}
+
+.bio-credentials li::marker {
+  color: var(--accent);
 }
 
 .credentials-card {

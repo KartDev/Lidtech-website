@@ -28,7 +28,23 @@ export type ValuePropItem = {
 export type ProofItem = {
   title: string;
   context: string;
+  situation: string;
+  work: string;
+  result: string;
+};
+
+export type EngagementItem = {
+  title: string;
+  context: string;
   detail: string;
+};
+
+export type Bio = {
+  name: string;
+  role: string;
+  paragraphs: string[];
+  credentialsLabel: string;
+  credentials: string[];
 };
 
 export type ProcessStep = {
@@ -71,7 +87,8 @@ export type SiteConfig = {
   services: ServiceItem[];
   valueProps: ValuePropItem[];
   proof: ProofItem[];
-  about: string[];
+  engagements: EngagementItem[];
+  bio: Bio;
   process: ProcessStep[];
   faq: FaqItem[];
   socials: SocialLink[];

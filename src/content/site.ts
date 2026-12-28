@@ -1,4 +1,6 @@
 import type {
+  Bio,
+  EngagementItem,
   FaqItem,
   ProcessStep,
   ProofItem,
@@ -103,7 +105,37 @@ const valueProps: ValuePropItem[] = [
   },
 ];
 
+// Every [PLACEHOLDER: ...] below must be replaced with a fact Oskar supplied before this ships.
 const proof: ProofItem[] = [
+  {
+    context: "[PLACEHOLDER: type of organisation, anonymised]",
+    title: "[PLACEHOLDER: project one in a few words]",
+    situation: "[PLACEHOLDER: what was wrong or missing]",
+    work: "[PLACEHOLDER: what Oskar did]",
+    result: "[PLACEHOLDER: what changed, with a real figure if there is one]",
+  },
+  {
+    context: "[PLACEHOLDER: type of organisation, anonymised]",
+    title: "[PLACEHOLDER: project two in a few words]",
+    situation: "[PLACEHOLDER: what was wrong or missing]",
+    work: "[PLACEHOLDER: what Oskar did]",
+    result: "[PLACEHOLDER: what changed, with a real figure if there is one]",
+  },
+];
+
+const bio: Bio = {
+  name: "Oskar Lidstrom",
+  role: "Cloud Architect and Consultant, Lidtech",
+  paragraphs: [
+    "[PLACEHOLDER: years of hands-on experience and main platforms]",
+    "[PLACEHOLDER: background, the roles that led here]",
+    "[PLACEHOLDER: how Oskar works with a client team]",
+  ],
+  credentialsLabel: "Certifications",
+  credentials: ["[PLACEHOLDER: current certifications, one per line]"],
+};
+
+const engagements: EngagementItem[] = [
   {
     title: "Advisory workshops",
     context: "Engagement format",
@@ -227,7 +259,7 @@ export const siteConfig: SiteConfig = {
   navItems: [
     { label: "Services", href: "#services" },
     { label: "Why Lidtech", href: "#why" },
-    { label: "Engagements", href: "#proof" },
+    { label: "Experience", href: "#proof" },
     { label: "About", href: "#about" },
     { label: "How We Help", href: "#process" },
     { label: "FAQ", href: "#faq" },
@@ -238,11 +270,8 @@ export const siteConfig: SiteConfig = {
   services,
   valueProps,
   proof,
-  about: [
-    "Lidtech helps organizations design, improve, and operate modern cloud and platform capabilities.",
-    "The focus is on building systems that are clear, repeatable, secure, scalable, and maintainable across cloud architecture, platform engineering, DevOps and CI/CD, Infrastructure as Code, cloud governance, and technical advisory.",
-    "Lidtech helps teams build stronger technical foundations so they can deliver faster, operate more reliably, and scale with less friction.",
-  ],
+  engagements,
+  bio,
   process,
   faq,
   socials,

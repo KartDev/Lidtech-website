@@ -122,7 +122,7 @@ export default function HomePage() {
               {/* next/image emitted a root-relative path in the static export, so use a plain img here. */}
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
-                alt={siteConfig.personName}
+                alt={siteConfig.bio.name}
                 className="hero-portrait-image"
                 height={512}
                 fetchPriority="high"
@@ -207,12 +207,46 @@ export default function HomePage() {
 
       <Section
         id="proof"
+        eyebrow="Selected Experience"
+        title="Work Oskar has delivered."
+        description="[PLACEHOLDER: one line saying where this work was done, with names left out]"
+      >
+        <div className="card-grid card-grid-proof">
+          {siteConfig.proof.map((item, index) => (
+            <article
+              className="proof-card reveal"
+              key={item.title}
+              style={{ animationDelay: `${index * 0.12}s` }}
+            >
+              <p className="proof-context">{item.context}</p>
+              <h3>{item.title}</h3>
+              <dl className="proof-facts">
+                <div>
+                  <dt>Situation</dt>
+                  <dd>{item.situation}</dd>
+                </div>
+                <div>
+                  <dt>Work</dt>
+                  <dd>{item.work}</dd>
+                </div>
+                <div>
+                  <dt>Result</dt>
+                  <dd>{item.result}</dd>
+                </div>
+              </dl>
+            </article>
+          ))}
+        </div>
+      </Section>
+
+      <Section
+        id="engagements"
         eyebrow="Engagement Formats"
         title="Start focused and expand only where it creates real value."
         description="Lidtech typically works through advisory workshops, fixed-scope projects, architecture and platform reviews, and retained advisory support."
       >
         <div className="card-grid card-grid-proof">
-          {siteConfig.proof.map((item, index) => (
+          {siteConfig.engagements.map((item, index) => (
             <article
               className="proof-card reveal"
               key={item.title}
@@ -229,15 +263,27 @@ export default function HomePage() {
       <Section
         id="about"
         eyebrow="About"
-        title="What Lidtech does."
+        title="Who you work with."
         description="Lidtech helps teams build stronger technical foundations so they can deliver faster, operate more reliably, and scale with less friction."
         tone="muted"
       >
         <div className="about-layout">
           <div className="about-copy reveal">
-            {siteConfig.about.map((paragraph) => (
+            <div>
+              <h3>{siteConfig.bio.name}</h3>
+              <p className="bio-role">{siteConfig.bio.role}</p>
+            </div>
+            {siteConfig.bio.paragraphs.map((paragraph) => (
               <p key={paragraph}>{paragraph}</p>
             ))}
+            <div>
+              <p className="proof-context">{siteConfig.bio.credentialsLabel}</p>
+              <ul className="bio-credentials">
+                {siteConfig.bio.credentials.map((credential) => (
+                  <li key={credential}>{credential}</li>
+                ))}
+              </ul>
+            </div>
           </div>
 
           <aside className="credentials-card reveal reveal-delay-1">
