@@ -150,7 +150,7 @@ const bio: Bio = {
   name: "Oskar Lidstrom",
   role: "Cloud Architect and Consultant, Lidtech",
   paragraphs: [
-    "I work hands-on with Azure, AWS, and Terraform across platform engineering, cloud governance, cost, and security.",
+    "I have 8+ years of hands-on experience with Azure, AWS, and Terraform across platform engineering, cloud governance, cost, and security.",
     "I started in IT support and have since worked as a cloud engineer, DevOps engineer, and solutions architect.",
   ],
 };
