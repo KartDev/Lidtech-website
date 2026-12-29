@@ -58,6 +58,12 @@ export type SiteConfig = {
     title: string;
     description: string;
   };
+  ogImage: {
+    url: string;
+    width: number;
+    height: number;
+    alt: string;
+  };
   hero: {
     eyebrow: string;
     title: string;
