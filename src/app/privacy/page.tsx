@@ -5,9 +5,9 @@ import { siteConfig } from "@/content/site";
 
 import "./privacy.css";
 
-// Last reviewed by Oskar Lidstrom: TODO(Oskar) review this text before merging. It describes the
-// data flows in this repo as of the date below. Update it when a service or form changes.
-const lastUpdated = "15 November 2026";
+// This text describes the data flows in this repo as of the date below. Update it when a service or
+// form changes. Scores are anonymized after an unsubscribe outside this repo, in MailerLite.
+const lastUpdated = "28 December 2026";
 
 export const metadata: Metadata = {
   title: "Privacy policy",
@@ -112,6 +112,15 @@ export default function PrivacyPage() {
               .
             </li>
             <li>
+              <strong>Lemon Squeezy</strong> handles purchases of Checklist Pro. When you buy through our checkout
+              link, Lemon Squeezy processes your contact and payment details under its own terms, and we receive your
+              order details so we can deliver and support your purchase. See{" "}
+              <a href="https://www.lemonsqueezy.com/privacy" rel="noreferrer" target="_blank">
+                Lemon Squeezy&apos;s privacy policy
+              </a>
+              .
+            </li>
+            <li>
               <strong>GitHub Pages</strong> hosts this website. Like any web host, it processes technical data such as
               your IP address when your browser loads a page. See{" "}
               <a
@@ -135,8 +144,9 @@ export default function PrivacyPage() {
           <h2>How long we keep it</h2>
           <p>
             We keep your name, email address and scores for as long as you stay subscribed. If you unsubscribe, we stop
-            sending emails. If you ask us to delete your data, we delete it from our email list, apart from what we
-            need to keep to make sure you are not emailed again.
+            sending emails and keep your scores only in anonymized form, no longer linked to your name or email
+            address. We keep your email address only to make sure you are not emailed again. If you ask us to delete
+            your data, we delete it from our email list, apart from what we need for that same purpose.
           </p>
           <p>
             Assessment answers saved in your browser stay there until you choose &quot;Start over&quot; or clear your

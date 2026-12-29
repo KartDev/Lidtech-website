@@ -415,15 +415,15 @@ function AssessmentResults({ result, onStartOver }: { result: AssessmentResult; 
       </section>
 
       <section className="assessment-cta-grid assessment-no-print">
-        <article className="assessment-card assessment-cta">
-          <p className="lead-card-label">Checklist Pro</p>
-          <p>Want the radar view, benchmarks and recommendations for each area? Checklist Pro, EUR 39.99.</p>
-          {assessmentConfig.proUrl && (
+        {assessmentConfig.proUrl && (
+          <article className="assessment-card assessment-cta">
+            <p className="lead-card-label">Checklist Pro</p>
+            <p>Want the radar view, benchmarks and recommendations for each area? Checklist Pro, EUR 39.99.</p>
             <a className="button button-secondary" href={assessmentConfig.proUrl} rel="noreferrer" target="_blank">
               Get Checklist Pro
             </a>
-          )}
-        </article>
+          </article>
+        )}
 
         <article className="assessment-card assessment-cta assessment-cta-dark">
           <p className="lead-card-label">Second opinion</p>

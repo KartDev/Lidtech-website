@@ -7,8 +7,12 @@ export const assessmentConfig = {
   /** Privacy policy page. The email gate stays disabled in production builds if this is null. */
   privacyPolicyUrl: "/privacy/" as string | null,
 
-  /** TODO(Oskar): Lemon Squeezy checkout URL for Cloud Platform Readiness Checklist Pro. */
-  proUrl: null as string | null,
+  /**
+   * Checkout URL for Cloud Platform Readiness Checklist Pro. Set to null to hide the whole offer.
+   * TODO(Oskar): replace with the Stripe checkout URL before Lemon Squeezy stops processing on
+   * 2027-03-31, and update the payment provider on the privacy page at the same time.
+   */
+  proUrl: "https://lidtech.lemonsqueezy.com/checkout/buy/68500903-46c4-47df-9ae6-677f3a48379d" as string | null,
 
   discoveryCallUrl: "https://calendly.com/oskar-lidtech/introduction",
 
@@ -23,5 +27,5 @@ export const assessmentConfig = {
   },
 
   consentText:
-    "By submitting, you get your results and occasional emails from Lidtech AB. Your answers are stored with your email so follow-up is relevant to you. Unsubscribe any time.",
+    "By submitting, you get your results and occasional emails from Lidtech AB. Your scores are stored with your email so follow-up is relevant to you. Your individual answers are not sent to us. Unsubscribe any time.",
 } as const;
