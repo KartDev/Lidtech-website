@@ -1,9 +1,11 @@
 import { assessmentConfig } from "./assessment-config";
 
 import type {
+  Bio,
+  EngagementItem,
   FaqItem,
   ProcessStep,
-  ProofItem,
+  Proof,
   ServiceItem,
   SiteConfig,
   SocialLink,
@@ -105,7 +107,57 @@ const valueProps: ValuePropItem[] = [
   },
 ];
 
-const proof: ProofItem[] = [
+const proof: Proof = {
+  certificationsLabel: "Certifications",
+  certifications: [
+    "AWS DevOps Engineer Professional",
+    "AWS Solutions Architect Associate",
+    "Azure Solutions Architect (AZ-305)",
+    "Azure DevOps Engineer (AZ-400)",
+    "Azure Administrator (AZ-104)",
+    "AWS Solutions Architect Professional (previously held, renewal planned)",
+  ],
+  reviewLabel: "Cloud Platform Review",
+  reviewTitle: "What you receive",
+  deliverables: [
+    {
+      title: "Findings report",
+      detail: "Your platform scored across six core areas, with the evidence behind each score.",
+    },
+    {
+      title: "Cost attribution snapshot",
+      detail: "Tagging coverage, unallocated spend, and the top waste candidates.",
+    },
+    {
+      title: "Prioritized roadmap",
+      detail:
+        "The top 10 actions with owner, effort, and impact, sequenced into 30, 60, and 90 days.",
+    },
+    {
+      title: "Executive summary",
+      detail: "One page for leadership and finance.",
+    },
+    {
+      title: "Live readout",
+      detail: "A walkthrough with your team, including how to start on the top three actions.",
+    },
+    {
+      title: "30-day follow-up call",
+      detail: "A check on progress and anything that is blocked.",
+    },
+  ],
+};
+
+const bio: Bio = {
+  name: "Oskar Lidstrom",
+  role: "Cloud Architect and Consultant, Lidtech",
+  paragraphs: [
+    "I have 8+ years of hands-on experience with Azure, AWS, and Terraform across platform engineering, cloud governance, cost, and security.",
+    "I started in IT support and have since worked as a cloud engineer, DevOps engineer, and solutions architect.",
+  ],
+};
+
+const engagements: EngagementItem[] = [
   {
     title: "Advisory workshops",
     context: "Engagement format",
@@ -236,7 +288,7 @@ export const siteConfig: SiteConfig = {
   navItems: [
     { label: "Services", href: "#services" },
     { label: "Why Lidtech", href: "#why" },
-    { label: "Engagements", href: "#proof" },
+    { label: "Credentials", href: "#proof" },
     { label: "About", href: "#about" },
     { label: "How We Help", href: "#process" },
     { label: "FAQ", href: "#faq" },
@@ -247,11 +299,8 @@ export const siteConfig: SiteConfig = {
   services,
   valueProps,
   proof,
-  about: [
-    "Lidtech helps organizations design, improve, and operate modern cloud and platform capabilities.",
-    "The focus is on building systems that are clear, repeatable, secure, scalable, and maintainable across cloud architecture, platform engineering, DevOps and CI/CD, Infrastructure as Code, cloud governance, and technical advisory.",
-    "Lidtech helps teams build stronger technical foundations so they can deliver faster, operate more reliably, and scale with less friction.",
-  ],
+  engagements,
+  bio,
   process,
   faq,
   socials,

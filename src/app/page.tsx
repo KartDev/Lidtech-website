@@ -130,7 +130,7 @@ export default function HomePage() {
               {/* next/image emitted a root-relative path in the static export, so use a plain img here. */}
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
-                alt={siteConfig.personName}
+                alt={siteConfig.bio.name}
                 className="hero-portrait-image"
                 height={512}
                 fetchPriority="high"
@@ -215,12 +215,44 @@ export default function HomePage() {
 
       <Section
         id="proof"
+        eyebrow="Credentials and Method"
+        title="Know what you are buying."
+        description="A standard Cloud Platform Review takes four weeks from read-only access to readout, and about six hours of your team's time. Nothing is changed in your environment."
+      >
+        <div className="proof-layout">
+          <article className="proof-card reveal">
+            <p className="proof-context">{siteConfig.proof.certificationsLabel}</p>
+            <h3>{siteConfig.bio.name}</h3>
+            <ul className="service-list">
+              {siteConfig.proof.certifications.map((certification) => (
+                <li key={certification}>{certification}</li>
+              ))}
+            </ul>
+          </article>
+
+          <article className="proof-card reveal reveal-delay-1">
+            <p className="proof-context">{siteConfig.proof.reviewLabel}</p>
+            <h3>{siteConfig.proof.reviewTitle}</h3>
+            <dl className="proof-facts">
+              {siteConfig.proof.deliverables.map((item) => (
+                <div key={item.title}>
+                  <dt>{item.title}</dt>
+                  <dd>{item.detail}</dd>
+                </div>
+              ))}
+            </dl>
+          </article>
+        </div>
+      </Section>
+
+      <Section
+        id="engagements"
         eyebrow="Engagement Formats"
         title="Start focused and expand only where it creates real value."
         description="Lidtech typically works through advisory workshops, fixed-scope projects, architecture and platform reviews, and retained advisory support."
       >
         <div className="card-grid card-grid-proof">
-          {siteConfig.proof.map((item, index) => (
+          {siteConfig.engagements.map((item, index) => (
             <article
               className="proof-card reveal"
               key={item.title}
@@ -237,13 +269,17 @@ export default function HomePage() {
       <Section
         id="about"
         eyebrow="About"
-        title="What Lidtech does."
+        title="Who you work with."
         description="Lidtech helps teams build stronger technical foundations so they can deliver faster, operate more reliably, and scale with less friction."
         tone="muted"
       >
         <div className="about-layout">
           <div className="about-copy reveal">
-            {siteConfig.about.map((paragraph) => (
+            <div>
+              <h3>{siteConfig.bio.name}</h3>
+              <p className="bio-role">{siteConfig.bio.role}</p>
+            </div>
+            {siteConfig.bio.paragraphs.map((paragraph) => (
               <p key={paragraph}>{paragraph}</p>
             ))}
           </div>
