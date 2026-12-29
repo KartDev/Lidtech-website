@@ -25,20 +25,28 @@ function ActionButton({
   label: string;
   variant?: "primary" | "secondary" | "ghost";
 }) {
-  const external = isExternalLink(href);
-
-  return (
-    <a
-      className={`button button-${variant}`}
-      href={href}
-      rel={external ? "noreferrer" : undefined}
-      target={external ? "_blank" : undefined}
-    >
+  const className = `button button-${variant}`;
+  const content = (
+    <>
       <span>{label}</span>
       <span aria-hidden="true" className="button-arrow">
         -&gt;
       </span>
-    </a>
+    </>
+  );
+
+  if (isExternalLink(href)) {
+    return (
+      <a className={className} href={href} rel="noreferrer" target="_blank">
+        {content}
+      </a>
+    );
+  }
+
+  return (
+    <Link className={className} href={href}>
+      {content}
+    </Link>
   );
 }
 
@@ -297,7 +305,7 @@ export default function HomePage() {
 
       <section className="cta-panel reveal">
         <div>
-          <p className="eyebrow">Final CTA</p>
+          <p className="eyebrow">Next Steps</p>
           <h2>Need support with cloud architecture, platform engineering, DevOps, or Infrastructure as Code?</h2>
           <p className="section-description">
             Let’s discuss what would be most useful for your team.
@@ -306,6 +314,11 @@ export default function HomePage() {
 
         <div className="cta-actions">
           <ActionButton href={siteConfig.bookingUrl} label="Book an Intro Call" />
+          <ActionButton
+            href={siteConfig.hero.secondaryCta.href}
+            label={siteConfig.hero.secondaryCta.label}
+            variant="secondary"
+          />
           <ActionButton
             href={`mailto:${siteConfig.email}`}
             label="Get in Touch"
